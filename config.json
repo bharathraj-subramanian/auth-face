@@ -1,0 +1,13 @@
+{
+  "camera_index": 0,
+  "idle_lock_seconds": 60,
+  "os_lock_seconds": 600,
+  "face_match_confidence_threshold": 70,
+  "consecutive_matches_required": 5,
+  "face_scan_timeout_seconds": 15,
+  "enrollment_samples": 40,
+  "data_dir": "face_data",
+  "model_path": "models/face_model.yml",
+  "labels_path": "models/labels.json",
+  "windows_username": "bhara"
+}

@@ -1,0 +1,4 @@
+face_data/
+models/
+__pycache__/
+*.pyc
